@@ -34,6 +34,12 @@ DarkMatterDeviants.exe --sim maps         # ASCII dump of generated maps
 DarkMatterDeviants.exe --sim savetest     # save / load round trip
 ```
 
+
+
+!(<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4b507137-cabf-4b84-97d3-2e513d9fb31c" />
+)
+
+
 ## Layout
 - `Core/` game root (640x360 16:9 canvas, integer scaling), assets, pixel font, input, settings
 - `Audio/` procedural synthesiser: 3 atmospheric music loops + ~35 SFX generated at boot (no audio files)
