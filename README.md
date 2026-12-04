@@ -36,8 +36,8 @@ DarkMatterDeviants.exe --sim savetest     # save / load round trip
 
 
 
-!(<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4b507137-cabf-4b84-97d3-2e513d9fb31c" />
-)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4b507137-cabf-4b84-97d3-2e513d9fb31c" />
+
 
 
 ## Layout
